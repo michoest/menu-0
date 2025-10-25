@@ -7256,7 +7256,7 @@
             "name": "Pfelmus",
             "amount": {
               "value": 250,
-              "unit": "r"
+              "unit": "g"
             },
             "optional": true
           }
@@ -7317,7 +7317,7 @@
         "recipe": "https://www.chefkoch.de/rezepte/2529831396465550/Pfannkuchen-Crepe-und-Pancake.html",
         "standardAmount": 2,
         "id": "41c50414-29bd-447e-965a-2b92fb82781b",
-        "completed": false
+        "completed": true
       },
       {
         "title": "Rêpes",

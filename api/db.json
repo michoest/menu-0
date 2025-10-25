@@ -6914,7 +6914,70 @@
         "categories": [],
         "ingredients": [
           {
-            "name": "",
+            "name": "Hackleisch",
+            "amount": {
+              "value": 125,
+              "unit": "g"
+            }
+          },
+          {
+            "name": "Eis in Röße M",
+            "amount": {
+              "value": 0.75,
+              "unit": ""
+            }
+          },
+          {
+            "name": "Rötchen",
+            "amount": {
+              "value": 0.5,
+              "unit": ""
+            }
+          },
+          {
+            "name": "Silie",
+            "amount": {
+              "value": 0.125,
+              "unit": "Bund"
+            }
+          },
+          {
+            "name": "Wiebels",
+            "amount": {
+              "value": 0.5,
+              "unit": ""
+            }
+          },
+          {
+            "name": "Senf",
+            "amount": {
+              "value": 0.5,
+              "unit": "EL"
+            }
+          },
+          {
+            "name": "Salz",
+            "amount": {
+              "value": null,
+              "unit": null
+            }
+          },
+          {
+            "name": "Feffer",
+            "amount": {
+              "value": null,
+              "unit": null
+            }
+          },
+          {
+            "name": "Rikapulver scharf",
+            "amount": {
+              "value": null,
+              "unit": null
+            }
+          },
+          {
+            "name": "Öl",
             "amount": {
               "value": null,
               "unit": null
@@ -6923,8 +6986,15 @@
         ],
         "recipe": "https://www.chefkoch.de/rezepte/1231241228164594/Hildes-Fleischkuechle.html",
         "standardAmount": 2,
+        "subdishes": [
+          {
+            "dish": "bc815c3d-8e24-4746-a93c-21c0d33fb82b",
+            "amountFactor": 1,
+            "optional": false
+          }
+        ],
         "id": "03f5b3f1-3bce-44fe-85f1-b33a715154c1",
-        "completed": false
+        "completed": true
       },
       {
         "title": "Cchinisagne",
@@ -7109,29 +7179,135 @@
       },
       {
         "title": "Sermarrn",
-        "category": "Süß",
+        "category": "Süßpeisen",
         "categories": [],
         "ingredients": [
           {
-            "name": "",
+            "name": "Sinen",
+            "amount": {
+              "value": 25,
+              "unit": "g"
+            }
+          },
+          {
+            "name": "Eigelb",
+            "amount": {
+              "value": 1.5,
+              "unit": ""
+            }
+          },
+          {
+            "name": "Bourbon-Nillezucker",
+            "amount": {
+              "value": 0.25,
+              "unit": "Packungs"
+            }
+          },
+          {
+            "name": "Zucker",
+            "amount": {
+              "value": 0.25,
+              "unit": "EL"
+            }
+          },
+          {
+            "name": "Salz",
             "amount": {
               "value": null,
               "unit": null
             }
+          },
+          {
+            "name": "Mehl",
+            "amount": {
+              "value": 62.5,
+              "unit": "g"
+            }
+          },
+          {
+            "name": "Milch",
+            "amount": {
+              "value": 125,
+              "unit": "ml"
+            }
+          },
+          {
+            "name": "Butter",
+            "amount": {
+              "value": 25,
+              "unit": "g"
+            }
+          },
+          {
+            "name": "Eiweiß",
+            "amount": {
+              "value": 1.5,
+              "unit": ""
+            }
+          },
+          {
+            "name": "Derzucker",
+            "amount": {
+              "value": 1,
+              "unit": "TL"
+            }
+          },
+          {
+            "name": "Pfelmus",
+            "amount": {
+              "value": 250,
+              "unit": "r"
+            },
+            "optional": true
           }
         ],
         "recipe": "https://www.chefkoch.de/rezepte/1031841208350942/Kaiserschmarrn-Tiroler-Landgasthofrezept.html",
         "standardAmount": 2,
         "id": "2294ffc7-774e-4116-9eac-0c26eb9d6328",
-        "completed": false
+        "completed": true
       },
       {
-        "title": "Pancakes",
+        "title": "Fannkuchs",
         "category": "Süß",
         "categories": [],
         "ingredients": [
           {
-            "name": "",
+            "name": "Mehl",
+            "amount": {
+              "value": 100,
+              "unit": "g"
+            }
+          },
+          {
+            "name": "Milch",
+            "amount": {
+              "value": 200,
+              "unit": "ml"
+            }
+          },
+          {
+            "name": "Salz",
+            "amount": {
+              "value": null,
+              "unit": null
+            }
+          },
+          {
+            "name": "Eis in Röße M",
+            "amount": {
+              "value": 0.75,
+              "unit": ""
+            }
+          },
+          {
+            "name": "Neralwasser",
+            "amount": {
+              "value": 0.25,
+              "unit": "Schuss"
+            }
+          },
+          {
+            "name": "Butter",
             "amount": {
               "value": null,
               "unit": null
@@ -7306,21 +7482,94 @@
       },
       {
         "title": "Ffels",
-        "category": "Süß",
+        "category": "Süßpeisen",
         "categories": [],
         "ingredients": [
           {
-            "name": "",
+            "name": "Zucker",
+            "amount": {
+              "value": 50,
+              "unit": "g"
+            }
+          },
+          {
+            "name": "Butter",
+            "amount": {
+              "value": 50,
+              "unit": "g"
+            }
+          },
+          {
+            "name": "Eis in Röße M",
+            "amount": {
+              "value": 1,
+              "unit": ""
+            }
+          },
+          {
+            "name": "Nillezucker",
+            "amount": {
+              "value": 0.2,
+              "unit": "Pck."
+            }
+          },
+          {
+            "name": "Mehl",
+            "amount": {
+              "value": 100,
+              "unit": "g"
+            }
+          },
+          {
+            "name": "Milch",
+            "amount": {
+              "value": 100,
+              "unit": "ml"
+            }
+          },
+          {
+            "name": "Backpulver",
+            "amount": {
+              "value": 0.1,
+              "unit": "Packungs"
+            }
+          },
+          {
+            "name": "Fett für Waffeleisen",
             "amount": {
               "value": null,
               "unit": null
             }
+          },
+          {
+            "name": "Gehobte Dels",
+            "amount": {
+              "value": null,
+              "unit": null
+            },
+            "optional": true
+          },
+          {
+            "name": "Koreme",
+            "amount": {
+              "value": null,
+              "unit": null
+            },
+            "optional": true
+          },
+          {
+            "name": "Obst",
+            "amount": {
+              "value": null,
+              "unit": null
+            },
+            "optional": true
           }
         ],
         "recipe": "https://www.chefkoch.de/rezepte/662351168076093/Geheimes-Waffelrezept.html",
         "standardAmount": 2,
         "id": "d20c225a-72a8-40a6-b611-ed05bb9dbd40",
-        "completed": false
+        "completed": true
       },
       {
         "title": "Cottarot",

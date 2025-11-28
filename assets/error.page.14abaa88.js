@@ -1,0 +1,1 @@
+import{Q as e}from"./QPage.20491c33.js";import{I as r,J as a,K as t,aO as o}from"./index.569fa22d.js";const f=Object.assign({name:"ErrorPage"},{__name:"error.page",setup(s){return(c,n)=>(r(),a(e,{class:"flex flex-center"},{default:t(()=>[o(" Error! ")]),_:1}))}});export{f as default};
